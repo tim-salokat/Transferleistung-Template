@@ -1,0 +1,12 @@
+*.aux
+*.bbl
+*.log
+*.out
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.toc
+*.run.xml
+*.synctex.gz
+*.bcf-SAVE-ERROR
